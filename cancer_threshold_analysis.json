@@ -1,0 +1,407 @@
+[
+  {
+    "immune_density": 0.1,
+    "life_force_placed": 12,
+    "pre_treatment_cancer": 6,
+    "final_cancer": 527,
+    "final_healthy": 0,
+    "cancer_eliminated": false,
+    "cancer_won": true
+  },
+  {
+    "immune_density": 0.1,
+    "life_force_placed": 13,
+    "pre_treatment_cancer": 7,
+    "final_cancer": 541,
+    "final_healthy": 0,
+    "cancer_eliminated": false,
+    "cancer_won": true
+  },
+  {
+    "immune_density": 0.1,
+    "life_force_placed": 16,
+    "pre_treatment_cancer": 18,
+    "final_cancer": 540,
+    "final_healthy": 0,
+    "cancer_eliminated": false,
+    "cancer_won": true
+  },
+  {
+    "immune_density": 0.1,
+    "life_force_placed": 11,
+    "pre_treatment_cancer": 7,
+    "final_cancer": 539,
+    "final_healthy": 0,
+    "cancer_eliminated": false,
+    "cancer_won": true
+  },
+  {
+    "immune_density": 0.1,
+    "life_force_placed": 11,
+    "pre_treatment_cancer": 7,
+    "final_cancer": 534,
+    "final_healthy": 0,
+    "cancer_eliminated": false,
+    "cancer_won": true
+  },
+  {
+    "immune_density": 0.2,
+    "life_force_placed": 30,
+    "pre_treatment_cancer": 6,
+    "final_cancer": 0,
+    "final_healthy": 29,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.2,
+    "life_force_placed": 24,
+    "pre_treatment_cancer": 14,
+    "final_cancer": 537,
+    "final_healthy": 0,
+    "cancer_eliminated": false,
+    "cancer_won": true
+  },
+  {
+    "immune_density": 0.2,
+    "life_force_placed": 36,
+    "pre_treatment_cancer": 7,
+    "final_cancer": 0,
+    "final_healthy": 21,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.2,
+    "life_force_placed": 29,
+    "pre_treatment_cancer": 9,
+    "final_cancer": 0,
+    "final_healthy": 46,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.2,
+    "life_force_placed": 21,
+    "pre_treatment_cancer": 14,
+    "final_cancer": 532,
+    "final_healthy": 0,
+    "cancer_eliminated": false,
+    "cancer_won": true
+  },
+  {
+    "immune_density": 0.3,
+    "life_force_placed": 47,
+    "pre_treatment_cancer": 11,
+    "final_cancer": 0,
+    "final_healthy": 18,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.3,
+    "life_force_placed": 39,
+    "pre_treatment_cancer": 15,
+    "final_cancer": 0,
+    "final_healthy": 114,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.3,
+    "life_force_placed": 48,
+    "pre_treatment_cancer": 10,
+    "final_cancer": 0,
+    "final_healthy": 60,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.3,
+    "life_force_placed": 51,
+    "pre_treatment_cancer": 25,
+    "final_cancer": 0,
+    "final_healthy": 32,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.3,
+    "life_force_placed": 43,
+    "pre_treatment_cancer": 11,
+    "final_cancer": 0,
+    "final_healthy": 28,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.4,
+    "life_force_placed": 57,
+    "pre_treatment_cancer": 21,
+    "final_cancer": 0,
+    "final_healthy": 9,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.4,
+    "life_force_placed": 65,
+    "pre_treatment_cancer": 7,
+    "final_cancer": 0,
+    "final_healthy": 58,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.4,
+    "life_force_placed": 63,
+    "pre_treatment_cancer": 11,
+    "final_cancer": 0,
+    "final_healthy": 13,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.4,
+    "life_force_placed": 67,
+    "pre_treatment_cancer": 8,
+    "final_cancer": 0,
+    "final_healthy": 6,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.4,
+    "life_force_placed": 63,
+    "pre_treatment_cancer": 19,
+    "final_cancer": 0,
+    "final_healthy": 28,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.5,
+    "life_force_placed": 63,
+    "pre_treatment_cancer": 12,
+    "final_cancer": 0,
+    "final_healthy": 8,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.5,
+    "life_force_placed": 72,
+    "pre_treatment_cancer": 15,
+    "final_cancer": 0,
+    "final_healthy": 34,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.5,
+    "life_force_placed": 64,
+    "pre_treatment_cancer": 15,
+    "final_cancer": 0,
+    "final_healthy": 38,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.5,
+    "life_force_placed": 69,
+    "pre_treatment_cancer": 14,
+    "final_cancer": 0,
+    "final_healthy": 24,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.5,
+    "life_force_placed": 73,
+    "pre_treatment_cancer": 16,
+    "final_cancer": 0,
+    "final_healthy": 29,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.6,
+    "life_force_placed": 98,
+    "pre_treatment_cancer": 9,
+    "final_cancer": 0,
+    "final_healthy": 36,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.6,
+    "life_force_placed": 88,
+    "pre_treatment_cancer": 11,
+    "final_cancer": 0,
+    "final_healthy": 49,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.6,
+    "life_force_placed": 84,
+    "pre_treatment_cancer": 10,
+    "final_cancer": 0,
+    "final_healthy": 24,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.6,
+    "life_force_placed": 91,
+    "pre_treatment_cancer": 10,
+    "final_cancer": 0,
+    "final_healthy": 16,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.6,
+    "life_force_placed": 91,
+    "pre_treatment_cancer": 13,
+    "final_cancer": 0,
+    "final_healthy": 121,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.7,
+    "life_force_placed": 102,
+    "pre_treatment_cancer": 11,
+    "final_cancer": 0,
+    "final_healthy": 31,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.7,
+    "life_force_placed": 97,
+    "pre_treatment_cancer": 8,
+    "final_cancer": 0,
+    "final_healthy": 27,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.7,
+    "life_force_placed": 104,
+    "pre_treatment_cancer": 1,
+    "final_cancer": 0,
+    "final_healthy": 15,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.7,
+    "life_force_placed": 104,
+    "pre_treatment_cancer": 13,
+    "final_cancer": 0,
+    "final_healthy": 72,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.7,
+    "life_force_placed": 93,
+    "pre_treatment_cancer": 8,
+    "final_cancer": 0,
+    "final_healthy": 35,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.8,
+    "life_force_placed": 112,
+    "pre_treatment_cancer": 10,
+    "final_cancer": 0,
+    "final_healthy": 14,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.8,
+    "life_force_placed": 116,
+    "pre_treatment_cancer": 11,
+    "final_cancer": 0,
+    "final_healthy": 12,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.8,
+    "life_force_placed": 118,
+    "pre_treatment_cancer": 4,
+    "final_cancer": 0,
+    "final_healthy": 37,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.8,
+    "life_force_placed": 112,
+    "pre_treatment_cancer": 9,
+    "final_cancer": 0,
+    "final_healthy": 13,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.8,
+    "life_force_placed": 109,
+    "pre_treatment_cancer": 10,
+    "final_cancer": 0,
+    "final_healthy": 26,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.9,
+    "life_force_placed": 126,
+    "pre_treatment_cancer": 13,
+    "final_cancer": 0,
+    "final_healthy": 104,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.9,
+    "life_force_placed": 127,
+    "pre_treatment_cancer": 12,
+    "final_cancer": 0,
+    "final_healthy": 10,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.9,
+    "life_force_placed": 129,
+    "pre_treatment_cancer": 10,
+    "final_cancer": 0,
+    "final_healthy": 24,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.9,
+    "life_force_placed": 128,
+    "pre_treatment_cancer": 12,
+    "final_cancer": 0,
+    "final_healthy": 4,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  },
+  {
+    "immune_density": 0.9,
+    "life_force_placed": 125,
+    "pre_treatment_cancer": 23,
+    "final_cancer": 0,
+    "final_healthy": 32,
+    "cancer_eliminated": true,
+    "cancer_won": false
+  }
+]

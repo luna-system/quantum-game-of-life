@@ -1,0 +1,1932 @@
+{
+  "metadata": {
+    "created": "2025-12-29T11:18:21.328798",
+    "num_games": 10,
+    "generations": 500,
+    "grid_size": "30x20",
+    "density": 0.2,
+    "cancer_size": 2
+  },
+  "untreated": [
+    {
+      "seed": 2000,
+      "treatment_applied": false,
+      "initial_cancer": 8,
+      "initial_life_force": 0,
+      "final_alive": 538,
+      "final_cancer": 538,
+      "final_healthy": 0,
+      "final_life_force": 0,
+      "cancer_peak": 538,
+      "cancer_peak_gen": 140,
+      "cancer_eliminated": false,
+      "cancer_eliminated_gen": null,
+      "cancer_won": true,
+      "population_survived": true,
+      "trajectory_sample": [
+        {
+          "gen": 0,
+          "alive": 139,
+          "cancer": 8,
+          "life_force": 0,
+          "healthy": 131
+        },
+        {
+          "gen": 50,
+          "alive": 301,
+          "cancer": 202,
+          "life_force": 6,
+          "healthy": 99
+        },
+        {
+          "gen": 100,
+          "alive": 510,
+          "cancer": 508,
+          "life_force": 0,
+          "healthy": 2
+        },
+        {
+          "gen": 150,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 200,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 250,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 300,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 350,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 400,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 450,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 500,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        }
+      ]
+    },
+    {
+      "seed": 2013,
+      "treatment_applied": false,
+      "initial_cancer": 7,
+      "initial_life_force": 0,
+      "final_alive": 536,
+      "final_cancer": 536,
+      "final_healthy": 0,
+      "final_life_force": 0,
+      "cancer_peak": 536,
+      "cancer_peak_gen": 168,
+      "cancer_eliminated": false,
+      "cancer_eliminated_gen": null,
+      "cancer_won": true,
+      "population_survived": true,
+      "trajectory_sample": [
+        {
+          "gen": 0,
+          "alive": 126,
+          "cancer": 7,
+          "life_force": 0,
+          "healthy": 119
+        },
+        {
+          "gen": 50,
+          "alive": 225,
+          "cancer": 151,
+          "life_force": 8,
+          "healthy": 74
+        },
+        {
+          "gen": 100,
+          "alive": 496,
+          "cancer": 486,
+          "life_force": 0,
+          "healthy": 10
+        },
+        {
+          "gen": 150,
+          "alive": 532,
+          "cancer": 532,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 200,
+          "alive": 536,
+          "cancer": 536,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 250,
+          "alive": 536,
+          "cancer": 536,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 300,
+          "alive": 536,
+          "cancer": 536,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 350,
+          "alive": 536,
+          "cancer": 536,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 400,
+          "alive": 536,
+          "cancer": 536,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 450,
+          "alive": 536,
+          "cancer": 536,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 500,
+          "alive": 536,
+          "cancer": 536,
+          "life_force": 0,
+          "healthy": 0
+        }
+      ]
+    },
+    {
+      "seed": 2026,
+      "treatment_applied": false,
+      "initial_cancer": 11,
+      "initial_life_force": 0,
+      "final_alive": 531,
+      "final_cancer": 531,
+      "final_healthy": 0,
+      "final_life_force": 0,
+      "cancer_peak": 531,
+      "cancer_peak_gen": 163,
+      "cancer_eliminated": false,
+      "cancer_eliminated_gen": null,
+      "cancer_won": true,
+      "population_survived": true,
+      "trajectory_sample": [
+        {
+          "gen": 0,
+          "alive": 111,
+          "cancer": 11,
+          "life_force": 0,
+          "healthy": 100
+        },
+        {
+          "gen": 50,
+          "alive": 275,
+          "cancer": 225,
+          "life_force": 4,
+          "healthy": 50
+        },
+        {
+          "gen": 100,
+          "alive": 502,
+          "cancer": 490,
+          "life_force": 1,
+          "healthy": 12
+        },
+        {
+          "gen": 150,
+          "alive": 530,
+          "cancer": 530,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 200,
+          "alive": 531,
+          "cancer": 531,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 250,
+          "alive": 531,
+          "cancer": 531,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 300,
+          "alive": 531,
+          "cancer": 531,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 350,
+          "alive": 531,
+          "cancer": 531,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 400,
+          "alive": 531,
+          "cancer": 531,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 450,
+          "alive": 531,
+          "cancer": 531,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 500,
+          "alive": 531,
+          "cancer": 531,
+          "life_force": 0,
+          "healthy": 0
+        }
+      ]
+    },
+    {
+      "seed": 2039,
+      "treatment_applied": false,
+      "initial_cancer": 6,
+      "initial_life_force": 0,
+      "final_alive": 540,
+      "final_cancer": 540,
+      "final_healthy": 0,
+      "final_life_force": 0,
+      "cancer_peak": 540,
+      "cancer_peak_gen": 140,
+      "cancer_eliminated": false,
+      "cancer_eliminated_gen": null,
+      "cancer_won": true,
+      "population_survived": true,
+      "trajectory_sample": [
+        {
+          "gen": 0,
+          "alive": 115,
+          "cancer": 6,
+          "life_force": 0,
+          "healthy": 109
+        },
+        {
+          "gen": 50,
+          "alive": 273,
+          "cancer": 203,
+          "life_force": 6,
+          "healthy": 70
+        },
+        {
+          "gen": 100,
+          "alive": 524,
+          "cancer": 523,
+          "life_force": 0,
+          "healthy": 1
+        },
+        {
+          "gen": 150,
+          "alive": 540,
+          "cancer": 540,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 200,
+          "alive": 540,
+          "cancer": 540,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 250,
+          "alive": 540,
+          "cancer": 540,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 300,
+          "alive": 540,
+          "cancer": 540,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 350,
+          "alive": 540,
+          "cancer": 540,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 400,
+          "alive": 540,
+          "cancer": 540,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 450,
+          "alive": 540,
+          "cancer": 540,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 500,
+          "alive": 540,
+          "cancer": 540,
+          "life_force": 0,
+          "healthy": 0
+        }
+      ]
+    },
+    {
+      "seed": 2052,
+      "treatment_applied": false,
+      "initial_cancer": 8,
+      "initial_life_force": 0,
+      "final_alive": 538,
+      "final_cancer": 538,
+      "final_healthy": 0,
+      "final_life_force": 0,
+      "cancer_peak": 538,
+      "cancer_peak_gen": 190,
+      "cancer_eliminated": false,
+      "cancer_eliminated_gen": null,
+      "cancer_won": true,
+      "population_survived": true,
+      "trajectory_sample": [
+        {
+          "gen": 0,
+          "alive": 129,
+          "cancer": 8,
+          "life_force": 0,
+          "healthy": 121
+        },
+        {
+          "gen": 50,
+          "alive": 223,
+          "cancer": 131,
+          "life_force": 4,
+          "healthy": 92
+        },
+        {
+          "gen": 100,
+          "alive": 454,
+          "cancer": 420,
+          "life_force": 1,
+          "healthy": 34
+        },
+        {
+          "gen": 150,
+          "alive": 532,
+          "cancer": 532,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 200,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 250,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 300,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 350,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 400,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 450,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 500,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        }
+      ]
+    },
+    {
+      "seed": 2065,
+      "treatment_applied": false,
+      "initial_cancer": 6,
+      "initial_life_force": 0,
+      "final_alive": 536,
+      "final_cancer": 536,
+      "final_healthy": 0,
+      "final_life_force": 0,
+      "cancer_peak": 536,
+      "cancer_peak_gen": 145,
+      "cancer_eliminated": false,
+      "cancer_eliminated_gen": null,
+      "cancer_won": true,
+      "population_survived": true,
+      "trajectory_sample": [
+        {
+          "gen": 0,
+          "alive": 114,
+          "cancer": 6,
+          "life_force": 0,
+          "healthy": 108
+        },
+        {
+          "gen": 50,
+          "alive": 287,
+          "cancer": 209,
+          "life_force": 6,
+          "healthy": 78
+        },
+        {
+          "gen": 100,
+          "alive": 501,
+          "cancer": 498,
+          "life_force": 2,
+          "healthy": 3
+        },
+        {
+          "gen": 150,
+          "alive": 536,
+          "cancer": 536,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 200,
+          "alive": 536,
+          "cancer": 536,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 250,
+          "alive": 536,
+          "cancer": 536,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 300,
+          "alive": 536,
+          "cancer": 536,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 350,
+          "alive": 536,
+          "cancer": 536,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 400,
+          "alive": 536,
+          "cancer": 536,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 450,
+          "alive": 536,
+          "cancer": 536,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 500,
+          "alive": 536,
+          "cancer": 536,
+          "life_force": 0,
+          "healthy": 0
+        }
+      ]
+    },
+    {
+      "seed": 2078,
+      "treatment_applied": false,
+      "initial_cancer": 8,
+      "initial_life_force": 0,
+      "final_alive": 532,
+      "final_cancer": 532,
+      "final_healthy": 0,
+      "final_life_force": 0,
+      "cancer_peak": 532,
+      "cancer_peak_gen": 186,
+      "cancer_eliminated": false,
+      "cancer_eliminated_gen": null,
+      "cancer_won": true,
+      "population_survived": true,
+      "trajectory_sample": [
+        {
+          "gen": 0,
+          "alive": 117,
+          "cancer": 8,
+          "life_force": 0,
+          "healthy": 109
+        },
+        {
+          "gen": 50,
+          "alive": 319,
+          "cancer": 246,
+          "life_force": 4,
+          "healthy": 73
+        },
+        {
+          "gen": 100,
+          "alive": 519,
+          "cancer": 518,
+          "life_force": 0,
+          "healthy": 1
+        },
+        {
+          "gen": 150,
+          "alive": 531,
+          "cancer": 531,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 200,
+          "alive": 532,
+          "cancer": 532,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 250,
+          "alive": 532,
+          "cancer": 532,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 300,
+          "alive": 532,
+          "cancer": 532,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 350,
+          "alive": 532,
+          "cancer": 532,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 400,
+          "alive": 532,
+          "cancer": 532,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 450,
+          "alive": 532,
+          "cancer": 532,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 500,
+          "alive": 532,
+          "cancer": 532,
+          "life_force": 0,
+          "healthy": 0
+        }
+      ]
+    },
+    {
+      "seed": 2091,
+      "treatment_applied": false,
+      "initial_cancer": 9,
+      "initial_life_force": 0,
+      "final_alive": 535,
+      "final_cancer": 535,
+      "final_healthy": 0,
+      "final_life_force": 0,
+      "cancer_peak": 535,
+      "cancer_peak_gen": 137,
+      "cancer_eliminated": false,
+      "cancer_eliminated_gen": null,
+      "cancer_won": true,
+      "population_survived": true,
+      "trajectory_sample": [
+        {
+          "gen": 0,
+          "alive": 144,
+          "cancer": 9,
+          "life_force": 0,
+          "healthy": 135
+        },
+        {
+          "gen": 50,
+          "alive": 272,
+          "cancer": 181,
+          "life_force": 3,
+          "healthy": 91
+        },
+        {
+          "gen": 100,
+          "alive": 497,
+          "cancer": 492,
+          "life_force": 2,
+          "healthy": 5
+        },
+        {
+          "gen": 150,
+          "alive": 535,
+          "cancer": 535,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 200,
+          "alive": 535,
+          "cancer": 535,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 250,
+          "alive": 535,
+          "cancer": 535,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 300,
+          "alive": 535,
+          "cancer": 535,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 350,
+          "alive": 535,
+          "cancer": 535,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 400,
+          "alive": 535,
+          "cancer": 535,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 450,
+          "alive": 535,
+          "cancer": 535,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 500,
+          "alive": 535,
+          "cancer": 535,
+          "life_force": 0,
+          "healthy": 0
+        }
+      ]
+    },
+    {
+      "seed": 2104,
+      "treatment_applied": false,
+      "initial_cancer": 11,
+      "initial_life_force": 0,
+      "final_alive": 538,
+      "final_cancer": 538,
+      "final_healthy": 0,
+      "final_life_force": 0,
+      "cancer_peak": 538,
+      "cancer_peak_gen": 157,
+      "cancer_eliminated": false,
+      "cancer_eliminated_gen": null,
+      "cancer_won": true,
+      "population_survived": true,
+      "trajectory_sample": [
+        {
+          "gen": 0,
+          "alive": 111,
+          "cancer": 11,
+          "life_force": 0,
+          "healthy": 100
+        },
+        {
+          "gen": 50,
+          "alive": 253,
+          "cancer": 208,
+          "life_force": 2,
+          "healthy": 45
+        },
+        {
+          "gen": 100,
+          "alive": 509,
+          "cancer": 501,
+          "life_force": 1,
+          "healthy": 8
+        },
+        {
+          "gen": 150,
+          "alive": 537,
+          "cancer": 537,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 200,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 250,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 300,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 350,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 400,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 450,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 500,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        }
+      ]
+    },
+    {
+      "seed": 2117,
+      "treatment_applied": false,
+      "initial_cancer": 8,
+      "initial_life_force": 0,
+      "final_alive": 538,
+      "final_cancer": 538,
+      "final_healthy": 0,
+      "final_life_force": 0,
+      "cancer_peak": 538,
+      "cancer_peak_gen": 137,
+      "cancer_eliminated": false,
+      "cancer_eliminated_gen": null,
+      "cancer_won": true,
+      "population_survived": true,
+      "trajectory_sample": [
+        {
+          "gen": 0,
+          "alive": 112,
+          "cancer": 8,
+          "life_force": 0,
+          "healthy": 104
+        },
+        {
+          "gen": 50,
+          "alive": 275,
+          "cancer": 224,
+          "life_force": 3,
+          "healthy": 51
+        },
+        {
+          "gen": 100,
+          "alive": 508,
+          "cancer": 504,
+          "life_force": 0,
+          "healthy": 4
+        },
+        {
+          "gen": 150,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 200,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 250,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 300,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 350,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 400,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 450,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 500,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        }
+      ]
+    }
+  ],
+  "treated": [
+    {
+      "seed": 2000,
+      "treatment_applied": true,
+      "initial_cancer": 8,
+      "initial_life_force": 53,
+      "final_alive": 531,
+      "final_cancer": 531,
+      "final_healthy": 0,
+      "final_life_force": 0,
+      "cancer_peak": 531,
+      "cancer_peak_gen": 202,
+      "cancer_eliminated": false,
+      "cancer_eliminated_gen": null,
+      "cancer_won": true,
+      "population_survived": true,
+      "trajectory_sample": [
+        {
+          "gen": 0,
+          "alive": 185,
+          "cancer": 8,
+          "life_force": 53,
+          "healthy": 177
+        },
+        {
+          "gen": 50,
+          "alive": 276,
+          "cancer": 171,
+          "life_force": 7,
+          "healthy": 105
+        },
+        {
+          "gen": 100,
+          "alive": 488,
+          "cancer": 476,
+          "life_force": 0,
+          "healthy": 12
+        },
+        {
+          "gen": 150,
+          "alive": 529,
+          "cancer": 529,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 200,
+          "alive": 530,
+          "cancer": 530,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 250,
+          "alive": 531,
+          "cancer": 531,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 300,
+          "alive": 531,
+          "cancer": 531,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 350,
+          "alive": 531,
+          "cancer": 531,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 400,
+          "alive": 531,
+          "cancer": 531,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 450,
+          "alive": 531,
+          "cancer": 531,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 500,
+          "alive": 531,
+          "cancer": 531,
+          "life_force": 0,
+          "healthy": 0
+        }
+      ]
+    },
+    {
+      "seed": 2013,
+      "treatment_applied": true,
+      "initial_cancer": 7,
+      "initial_life_force": 53,
+      "final_alive": 538,
+      "final_cancer": 538,
+      "final_healthy": 0,
+      "final_life_force": 0,
+      "cancer_peak": 538,
+      "cancer_peak_gen": 172,
+      "cancer_eliminated": false,
+      "cancer_eliminated_gen": null,
+      "cancer_won": true,
+      "population_survived": true,
+      "trajectory_sample": [
+        {
+          "gen": 0,
+          "alive": 173,
+          "cancer": 7,
+          "life_force": 53,
+          "healthy": 166
+        },
+        {
+          "gen": 50,
+          "alive": 255,
+          "cancer": 202,
+          "life_force": 6,
+          "healthy": 53
+        },
+        {
+          "gen": 100,
+          "alive": 506,
+          "cancer": 500,
+          "life_force": 0,
+          "healthy": 6
+        },
+        {
+          "gen": 150,
+          "alive": 535,
+          "cancer": 535,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 200,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 250,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 300,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 350,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 400,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 450,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 500,
+          "alive": 538,
+          "cancer": 538,
+          "life_force": 0,
+          "healthy": 0
+        }
+      ]
+    },
+    {
+      "seed": 2026,
+      "treatment_applied": true,
+      "initial_cancer": 11,
+      "initial_life_force": 52,
+      "final_alive": 542,
+      "final_cancer": 542,
+      "final_healthy": 0,
+      "final_life_force": 0,
+      "cancer_peak": 542,
+      "cancer_peak_gen": 182,
+      "cancer_eliminated": false,
+      "cancer_eliminated_gen": null,
+      "cancer_won": true,
+      "population_survived": true,
+      "trajectory_sample": [
+        {
+          "gen": 0,
+          "alive": 157,
+          "cancer": 11,
+          "life_force": 52,
+          "healthy": 146
+        },
+        {
+          "gen": 50,
+          "alive": 201,
+          "cancer": 137,
+          "life_force": 7,
+          "healthy": 64
+        },
+        {
+          "gen": 100,
+          "alive": 461,
+          "cancer": 430,
+          "life_force": 2,
+          "healthy": 31
+        },
+        {
+          "gen": 150,
+          "alive": 539,
+          "cancer": 539,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 200,
+          "alive": 542,
+          "cancer": 542,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 250,
+          "alive": 542,
+          "cancer": 542,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 300,
+          "alive": 542,
+          "cancer": 542,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 350,
+          "alive": 542,
+          "cancer": 542,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 400,
+          "alive": 542,
+          "cancer": 542,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 450,
+          "alive": 542,
+          "cancer": 542,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 500,
+          "alive": 542,
+          "cancer": 542,
+          "life_force": 0,
+          "healthy": 0
+        }
+      ]
+    },
+    {
+      "seed": 2039,
+      "treatment_applied": true,
+      "initial_cancer": 6,
+      "initial_life_force": 53,
+      "final_alive": 535,
+      "final_cancer": 535,
+      "final_healthy": 0,
+      "final_life_force": 0,
+      "cancer_peak": 535,
+      "cancer_peak_gen": 202,
+      "cancer_eliminated": false,
+      "cancer_eliminated_gen": null,
+      "cancer_won": true,
+      "population_survived": true,
+      "trajectory_sample": [
+        {
+          "gen": 0,
+          "alive": 155,
+          "cancer": 6,
+          "life_force": 53,
+          "healthy": 149
+        },
+        {
+          "gen": 50,
+          "alive": 250,
+          "cancer": 181,
+          "life_force": 5,
+          "healthy": 69
+        },
+        {
+          "gen": 100,
+          "alive": 504,
+          "cancer": 501,
+          "life_force": 0,
+          "healthy": 3
+        },
+        {
+          "gen": 150,
+          "alive": 534,
+          "cancer": 534,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 200,
+          "alive": 534,
+          "cancer": 534,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 250,
+          "alive": 535,
+          "cancer": 535,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 300,
+          "alive": 535,
+          "cancer": 535,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 350,
+          "alive": 535,
+          "cancer": 535,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 400,
+          "alive": 535,
+          "cancer": 535,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 450,
+          "alive": 535,
+          "cancer": 535,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 500,
+          "alive": 535,
+          "cancer": 535,
+          "life_force": 0,
+          "healthy": 0
+        }
+      ]
+    },
+    {
+      "seed": 2052,
+      "treatment_applied": true,
+      "initial_cancer": 8,
+      "initial_life_force": 53,
+      "final_alive": 535,
+      "final_cancer": 535,
+      "final_healthy": 0,
+      "final_life_force": 0,
+      "cancer_peak": 535,
+      "cancer_peak_gen": 160,
+      "cancer_eliminated": false,
+      "cancer_eliminated_gen": null,
+      "cancer_won": true,
+      "population_survived": true,
+      "trajectory_sample": [
+        {
+          "gen": 0,
+          "alive": 163,
+          "cancer": 8,
+          "life_force": 53,
+          "healthy": 155
+        },
+        {
+          "gen": 50,
+          "alive": 245,
+          "cancer": 162,
+          "life_force": 3,
+          "healthy": 83
+        },
+        {
+          "gen": 100,
+          "alive": 506,
+          "cancer": 505,
+          "life_force": 0,
+          "healthy": 1
+        },
+        {
+          "gen": 150,
+          "alive": 534,
+          "cancer": 534,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 200,
+          "alive": 535,
+          "cancer": 535,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 250,
+          "alive": 535,
+          "cancer": 535,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 300,
+          "alive": 535,
+          "cancer": 535,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 350,
+          "alive": 535,
+          "cancer": 535,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 400,
+          "alive": 535,
+          "cancer": 535,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 450,
+          "alive": 535,
+          "cancer": 535,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 500,
+          "alive": 535,
+          "cancer": 535,
+          "life_force": 0,
+          "healthy": 0
+        }
+      ]
+    },
+    {
+      "seed": 2065,
+      "treatment_applied": true,
+      "initial_cancer": 6,
+      "initial_life_force": 53,
+      "final_alive": 533,
+      "final_cancer": 533,
+      "final_healthy": 0,
+      "final_life_force": 0,
+      "cancer_peak": 533,
+      "cancer_peak_gen": 139,
+      "cancer_eliminated": false,
+      "cancer_eliminated_gen": null,
+      "cancer_won": true,
+      "population_survived": true,
+      "trajectory_sample": [
+        {
+          "gen": 0,
+          "alive": 162,
+          "cancer": 6,
+          "life_force": 53,
+          "healthy": 156
+        },
+        {
+          "gen": 50,
+          "alive": 281,
+          "cancer": 200,
+          "life_force": 8,
+          "healthy": 81
+        },
+        {
+          "gen": 100,
+          "alive": 502,
+          "cancer": 501,
+          "life_force": 0,
+          "healthy": 1
+        },
+        {
+          "gen": 150,
+          "alive": 533,
+          "cancer": 533,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 200,
+          "alive": 533,
+          "cancer": 533,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 250,
+          "alive": 533,
+          "cancer": 533,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 300,
+          "alive": 533,
+          "cancer": 533,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 350,
+          "alive": 533,
+          "cancer": 533,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 400,
+          "alive": 533,
+          "cancer": 533,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 450,
+          "alive": 533,
+          "cancer": 533,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 500,
+          "alive": 533,
+          "cancer": 533,
+          "life_force": 0,
+          "healthy": 0
+        }
+      ]
+    },
+    {
+      "seed": 2078,
+      "treatment_applied": true,
+      "initial_cancer": 8,
+      "initial_life_force": 53,
+      "final_alive": 536,
+      "final_cancer": 536,
+      "final_healthy": 0,
+      "final_life_force": 0,
+      "cancer_peak": 536,
+      "cancer_peak_gen": 187,
+      "cancer_eliminated": false,
+      "cancer_eliminated_gen": null,
+      "cancer_won": true,
+      "population_survived": true,
+      "trajectory_sample": [
+        {
+          "gen": 0,
+          "alive": 157,
+          "cancer": 8,
+          "life_force": 53,
+          "healthy": 149
+        },
+        {
+          "gen": 50,
+          "alive": 269,
+          "cancer": 192,
+          "life_force": 6,
+          "healthy": 77
+        },
+        {
+          "gen": 100,
+          "alive": 477,
+          "cancer": 467,
+          "life_force": 1,
+          "healthy": 10
+        },
+        {
+          "gen": 150,
+          "alive": 532,
+          "cancer": 532,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 200,
+          "alive": 536,
+          "cancer": 536,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 250,
+          "alive": 536,
+          "cancer": 536,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 300,
+          "alive": 536,
+          "cancer": 536,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 350,
+          "alive": 536,
+          "cancer": 536,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 400,
+          "alive": 536,
+          "cancer": 536,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 450,
+          "alive": 536,
+          "cancer": 536,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 500,
+          "alive": 536,
+          "cancer": 536,
+          "life_force": 0,
+          "healthy": 0
+        }
+      ]
+    },
+    {
+      "seed": 2091,
+      "treatment_applied": true,
+      "initial_cancer": 9,
+      "initial_life_force": 53,
+      "final_alive": 532,
+      "final_cancer": 532,
+      "final_healthy": 0,
+      "final_life_force": 0,
+      "cancer_peak": 532,
+      "cancer_peak_gen": 172,
+      "cancer_eliminated": false,
+      "cancer_eliminated_gen": null,
+      "cancer_won": true,
+      "population_survived": true,
+      "trajectory_sample": [
+        {
+          "gen": 0,
+          "alive": 186,
+          "cancer": 9,
+          "life_force": 53,
+          "healthy": 177
+        },
+        {
+          "gen": 50,
+          "alive": 274,
+          "cancer": 179,
+          "life_force": 0,
+          "healthy": 95
+        },
+        {
+          "gen": 100,
+          "alive": 500,
+          "cancer": 497,
+          "life_force": 0,
+          "healthy": 3
+        },
+        {
+          "gen": 150,
+          "alive": 529,
+          "cancer": 529,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 200,
+          "alive": 532,
+          "cancer": 532,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 250,
+          "alive": 532,
+          "cancer": 532,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 300,
+          "alive": 532,
+          "cancer": 532,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 350,
+          "alive": 532,
+          "cancer": 532,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 400,
+          "alive": 532,
+          "cancer": 532,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 450,
+          "alive": 532,
+          "cancer": 532,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 500,
+          "alive": 532,
+          "cancer": 532,
+          "life_force": 0,
+          "healthy": 0
+        }
+      ]
+    },
+    {
+      "seed": 2104,
+      "treatment_applied": true,
+      "initial_cancer": 11,
+      "initial_life_force": 53,
+      "final_alive": 531,
+      "final_cancer": 531,
+      "final_healthy": 0,
+      "final_life_force": 0,
+      "cancer_peak": 531,
+      "cancer_peak_gen": 159,
+      "cancer_eliminated": false,
+      "cancer_eliminated_gen": null,
+      "cancer_won": true,
+      "population_survived": true,
+      "trajectory_sample": [
+        {
+          "gen": 0,
+          "alive": 153,
+          "cancer": 11,
+          "life_force": 53,
+          "healthy": 142
+        },
+        {
+          "gen": 50,
+          "alive": 252,
+          "cancer": 208,
+          "life_force": 4,
+          "healthy": 44
+        },
+        {
+          "gen": 100,
+          "alive": 511,
+          "cancer": 510,
+          "life_force": 0,
+          "healthy": 1
+        },
+        {
+          "gen": 150,
+          "alive": 530,
+          "cancer": 530,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 200,
+          "alive": 531,
+          "cancer": 531,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 250,
+          "alive": 531,
+          "cancer": 531,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 300,
+          "alive": 531,
+          "cancer": 531,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 350,
+          "alive": 531,
+          "cancer": 531,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 400,
+          "alive": 531,
+          "cancer": 531,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 450,
+          "alive": 531,
+          "cancer": 531,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 500,
+          "alive": 531,
+          "cancer": 531,
+          "life_force": 0,
+          "healthy": 0
+        }
+      ]
+    },
+    {
+      "seed": 2117,
+      "treatment_applied": true,
+      "initial_cancer": 8,
+      "initial_life_force": 52,
+      "final_alive": 541,
+      "final_cancer": 541,
+      "final_healthy": 0,
+      "final_life_force": 0,
+      "cancer_peak": 541,
+      "cancer_peak_gen": 131,
+      "cancer_eliminated": false,
+      "cancer_eliminated_gen": null,
+      "cancer_won": true,
+      "population_survived": true,
+      "trajectory_sample": [
+        {
+          "gen": 0,
+          "alive": 158,
+          "cancer": 8,
+          "life_force": 52,
+          "healthy": 150
+        },
+        {
+          "gen": 50,
+          "alive": 290,
+          "cancer": 234,
+          "life_force": 3,
+          "healthy": 56
+        },
+        {
+          "gen": 100,
+          "alive": 531,
+          "cancer": 531,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 150,
+          "alive": 541,
+          "cancer": 541,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 200,
+          "alive": 541,
+          "cancer": 541,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 250,
+          "alive": 541,
+          "cancer": 541,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 300,
+          "alive": 541,
+          "cancer": 541,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 350,
+          "alive": 541,
+          "cancer": 541,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 400,
+          "alive": 541,
+          "cancer": 541,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 450,
+          "alive": 541,
+          "cancer": 541,
+          "life_force": 0,
+          "healthy": 0
+        },
+        {
+          "gen": 500,
+          "alive": 541,
+          "cancer": 541,
+          "life_force": 0,
+          "healthy": 0
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "untreated": {
+      "eliminated": 0,
+      "cancer_won": 10,
+      "survived": 10,
+      "avg_final_cancer": 536.2,
+      "avg_final_healthy": 0.0,
+      "avg_peak_cancer": 536.2
+    },
+    "treated": {
+      "eliminated": 0,
+      "cancer_won": 10,
+      "survived": 10,
+      "avg_final_cancer": 535.4,
+      "avg_final_healthy": 0.0,
+      "avg_peak_cancer": 535.4
+    }
+  }
+}

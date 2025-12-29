@@ -1,0 +1,710 @@
+{
+  "metadata": {
+    "created": "2025-12-29T11:13:50.824022",
+    "num_games": 10,
+    "generations": 500,
+    "grid_size": "30x20",
+    "density": 0.25
+  },
+  "games": [
+    {
+      "seed": 1000,
+      "classical": {
+        "starting_pop": 142,
+        "final_pop": 0,
+        "peak_pop": 142,
+        "peak_gen": 0,
+        "min_pop": 0,
+        "min_gen": 4,
+        "avg_pop": 0.3213572854291417,
+        "extinct": true,
+        "extinction_gen": 4,
+        "survived_gens": 4,
+        "final_states": {
+          "CREATIVE": 0,
+          "ANALYTIC": 0,
+          "SUPERPOSITION": 0,
+          "LIFE_FORCE": 0,
+          "CANCER": 0,
+          "EMPTY": 600
+        },
+        "population_trajectory": [
+          142,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "quantum": {
+        "starting_pop": 142,
+        "final_pop": 98,
+        "peak_pop": 160,
+        "peak_gen": 1,
+        "min_pop": 28,
+        "min_gen": 150,
+        "avg_pop": 77.1057884231537,
+        "extinct": false,
+        "extinction_gen": null,
+        "survived_gens": 501,
+        "final_states": {
+          "CREATIVE": 40,
+          "ANALYTIC": 9,
+          "SUPERPOSITION": 38,
+          "LIFE_FORCE": 11,
+          "CANCER": 0,
+          "EMPTY": 502
+        },
+        "population_trajectory": [
+          142,
+          58,
+          55,
+          28,
+          77,
+          87,
+          67,
+          77,
+          130,
+          122,
+          98
+        ]
+      }
+    },
+    {
+      "seed": 1007,
+      "classical": {
+        "starting_pop": 147,
+        "final_pop": 0,
+        "peak_pop": 147,
+        "peak_gen": 0,
+        "min_pop": 0,
+        "min_gen": 3,
+        "avg_pop": 0.33532934131736525,
+        "extinct": true,
+        "extinction_gen": 3,
+        "survived_gens": 3,
+        "final_states": {
+          "CREATIVE": 0,
+          "ANALYTIC": 0,
+          "SUPERPOSITION": 0,
+          "LIFE_FORCE": 0,
+          "CANCER": 0,
+          "EMPTY": 600
+        },
+        "population_trajectory": [
+          147,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "quantum": {
+        "starting_pop": 147,
+        "final_pop": 43,
+        "peak_pop": 166,
+        "peak_gen": 129,
+        "min_pop": 33,
+        "min_gen": 479,
+        "avg_pop": 73.8622754491018,
+        "extinct": false,
+        "extinction_gen": null,
+        "survived_gens": 501,
+        "final_states": {
+          "CREATIVE": 13,
+          "ANALYTIC": 4,
+          "SUPERPOSITION": 14,
+          "LIFE_FORCE": 12,
+          "CANCER": 0,
+          "EMPTY": 557
+        },
+        "population_trajectory": [
+          147,
+          43,
+          56,
+          86,
+          98,
+          69,
+          67,
+          48,
+          77,
+          89,
+          43
+        ]
+      }
+    },
+    {
+      "seed": 1014,
+      "classical": {
+        "starting_pop": 157,
+        "final_pop": 0,
+        "peak_pop": 157,
+        "peak_gen": 0,
+        "min_pop": 0,
+        "min_gen": 3,
+        "avg_pop": 0.35528942115768464,
+        "extinct": true,
+        "extinction_gen": 3,
+        "survived_gens": 3,
+        "final_states": {
+          "CREATIVE": 0,
+          "ANALYTIC": 0,
+          "SUPERPOSITION": 0,
+          "LIFE_FORCE": 0,
+          "CANCER": 0,
+          "EMPTY": 600
+        },
+        "population_trajectory": [
+          157,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "quantum": {
+        "starting_pop": 157,
+        "final_pop": 26,
+        "peak_pop": 179,
+        "peak_gen": 1,
+        "min_pop": 21,
+        "min_gen": 55,
+        "avg_pop": 36.81037924151697,
+        "extinct": false,
+        "extinction_gen": null,
+        "survived_gens": 501,
+        "final_states": {
+          "CREATIVE": 10,
+          "ANALYTIC": 2,
+          "SUPERPOSITION": 0,
+          "LIFE_FORCE": 14,
+          "CANCER": 0,
+          "EMPTY": 574
+        },
+        "population_trajectory": [
+          157,
+          23,
+          36,
+          45,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26
+        ]
+      }
+    },
+    {
+      "seed": 1021,
+      "classical": {
+        "starting_pop": 161,
+        "final_pop": 0,
+        "peak_pop": 161,
+        "peak_gen": 0,
+        "min_pop": 0,
+        "min_gen": 3,
+        "avg_pop": 0.38922155688622756,
+        "extinct": true,
+        "extinction_gen": 3,
+        "survived_gens": 3,
+        "final_states": {
+          "CREATIVE": 0,
+          "ANALYTIC": 0,
+          "SUPERPOSITION": 0,
+          "LIFE_FORCE": 0,
+          "CANCER": 0,
+          "EMPTY": 600
+        },
+        "population_trajectory": [
+          161,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "quantum": {
+        "starting_pop": 161,
+        "final_pop": 12,
+        "peak_pop": 196,
+        "peak_gen": 1,
+        "min_pop": 12,
+        "min_gen": 138,
+        "avg_pop": 27.25748502994012,
+        "extinct": false,
+        "extinction_gen": null,
+        "survived_gens": 501,
+        "final_states": {
+          "CREATIVE": 1,
+          "ANALYTIC": 0,
+          "SUPERPOSITION": 8,
+          "LIFE_FORCE": 3,
+          "CANCER": 0,
+          "EMPTY": 588
+        },
+        "population_trajectory": [
+          161,
+          124,
+          44,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12
+        ]
+      }
+    },
+    {
+      "seed": 1028,
+      "classical": {
+        "starting_pop": 161,
+        "final_pop": 0,
+        "peak_pop": 161,
+        "peak_gen": 0,
+        "min_pop": 0,
+        "min_gen": 4,
+        "avg_pop": 0.3972055888223553,
+        "extinct": true,
+        "extinction_gen": 4,
+        "survived_gens": 4,
+        "final_states": {
+          "CREATIVE": 0,
+          "ANALYTIC": 0,
+          "SUPERPOSITION": 0,
+          "LIFE_FORCE": 0,
+          "CANCER": 0,
+          "EMPTY": 600
+        },
+        "population_trajectory": [
+          161,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "quantum": {
+        "starting_pop": 161,
+        "final_pop": 4,
+        "peak_pop": 163,
+        "peak_gen": 1,
+        "min_pop": 4,
+        "min_gen": 265,
+        "avg_pop": 36.91616766467066,
+        "extinct": false,
+        "extinction_gen": null,
+        "survived_gens": 501,
+        "final_states": {
+          "CREATIVE": 3,
+          "ANALYTIC": 0,
+          "SUPERPOSITION": 0,
+          "LIFE_FORCE": 1,
+          "CANCER": 0,
+          "EMPTY": 596
+        },
+        "population_trajectory": [
+          161,
+          46,
+          66,
+          103,
+          69,
+          26,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "seed": 1035,
+      "classical": {
+        "starting_pop": 165,
+        "final_pop": 0,
+        "peak_pop": 165,
+        "peak_gen": 0,
+        "min_pop": 0,
+        "min_gen": 3,
+        "avg_pop": 0.37924151696606784,
+        "extinct": true,
+        "extinction_gen": 3,
+        "survived_gens": 3,
+        "final_states": {
+          "CREATIVE": 0,
+          "ANALYTIC": 0,
+          "SUPERPOSITION": 0,
+          "LIFE_FORCE": 0,
+          "CANCER": 0,
+          "EMPTY": 600
+        },
+        "population_trajectory": [
+          165,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "quantum": {
+        "starting_pop": 165,
+        "final_pop": 38,
+        "peak_pop": 191,
+        "peak_gen": 1,
+        "min_pop": 7,
+        "min_gen": 326,
+        "avg_pop": 68.52095808383234,
+        "extinct": false,
+        "extinction_gen": null,
+        "survived_gens": 501,
+        "final_states": {
+          "CREATIVE": 6,
+          "ANALYTIC": 2,
+          "SUPERPOSITION": 29,
+          "LIFE_FORCE": 1,
+          "CANCER": 0,
+          "EMPTY": 562
+        },
+        "population_trajectory": [
+          165,
+          63,
+          108,
+          65,
+          66,
+          121,
+          46,
+          45,
+          54,
+          27,
+          38
+        ]
+      }
+    },
+    {
+      "seed": 1042,
+      "classical": {
+        "starting_pop": 137,
+        "final_pop": 0,
+        "peak_pop": 137,
+        "peak_gen": 0,
+        "min_pop": 0,
+        "min_gen": 2,
+        "avg_pop": 0.3013972055888224,
+        "extinct": true,
+        "extinction_gen": 2,
+        "survived_gens": 2,
+        "final_states": {
+          "CREATIVE": 0,
+          "ANALYTIC": 0,
+          "SUPERPOSITION": 0,
+          "LIFE_FORCE": 0,
+          "CANCER": 0,
+          "EMPTY": 600
+        },
+        "population_trajectory": [
+          137,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "quantum": {
+        "starting_pop": 137,
+        "final_pop": 31,
+        "peak_pop": 159,
+        "peak_gen": 7,
+        "min_pop": 27,
+        "min_gen": 114,
+        "avg_pop": 41.45309381237525,
+        "extinct": false,
+        "extinction_gen": null,
+        "survived_gens": 501,
+        "final_states": {
+          "CREATIVE": 14,
+          "ANALYTIC": 7,
+          "SUPERPOSITION": 0,
+          "LIFE_FORCE": 10,
+          "CANCER": 0,
+          "EMPTY": 569
+        },
+        "population_trajectory": [
+          137,
+          46,
+          61,
+          31,
+          31,
+          31,
+          31,
+          31,
+          31,
+          31,
+          31
+        ]
+      }
+    },
+    {
+      "seed": 1049,
+      "classical": {
+        "starting_pop": 135,
+        "final_pop": 0,
+        "peak_pop": 135,
+        "peak_gen": 0,
+        "min_pop": 0,
+        "min_gen": 3,
+        "avg_pop": 0.30538922155688625,
+        "extinct": true,
+        "extinction_gen": 3,
+        "survived_gens": 3,
+        "final_states": {
+          "CREATIVE": 0,
+          "ANALYTIC": 0,
+          "SUPERPOSITION": 0,
+          "LIFE_FORCE": 0,
+          "CANCER": 0,
+          "EMPTY": 600
+        },
+        "population_trajectory": [
+          135,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "quantum": {
+        "starting_pop": 135,
+        "final_pop": 14,
+        "peak_pop": 148,
+        "peak_gen": 1,
+        "min_pop": 14,
+        "min_gen": 187,
+        "avg_pop": 37.41317365269461,
+        "extinct": false,
+        "extinction_gen": null,
+        "survived_gens": 501,
+        "final_states": {
+          "CREATIVE": 5,
+          "ANALYTIC": 1,
+          "SUPERPOSITION": 4,
+          "LIFE_FORCE": 4,
+          "CANCER": 0,
+          "EMPTY": 586
+        },
+        "population_trajectory": [
+          135,
+          96,
+          91,
+          77,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14
+        ]
+      }
+    },
+    {
+      "seed": 1056,
+      "classical": {
+        "starting_pop": 140,
+        "final_pop": 0,
+        "peak_pop": 140,
+        "peak_gen": 0,
+        "min_pop": 0,
+        "min_gen": 4,
+        "avg_pop": 0.3253493013972056,
+        "extinct": true,
+        "extinction_gen": 4,
+        "survived_gens": 4,
+        "final_states": {
+          "CREATIVE": 0,
+          "ANALYTIC": 0,
+          "SUPERPOSITION": 0,
+          "LIFE_FORCE": 0,
+          "CANCER": 0,
+          "EMPTY": 600
+        },
+        "population_trajectory": [
+          140,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "quantum": {
+        "starting_pop": 140,
+        "final_pop": 22,
+        "peak_pop": 164,
+        "peak_gen": 2,
+        "min_pop": 22,
+        "min_gen": 212,
+        "avg_pop": 46.46906187624751,
+        "extinct": false,
+        "extinction_gen": null,
+        "survived_gens": 501,
+        "final_states": {
+          "CREATIVE": 9,
+          "ANALYTIC": 2,
+          "SUPERPOSITION": 0,
+          "LIFE_FORCE": 11,
+          "CANCER": 0,
+          "EMPTY": 578
+        },
+        "population_trajectory": [
+          140,
+          58,
+          89,
+          73,
+          38,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22
+        ]
+      }
+    },
+    {
+      "seed": 1063,
+      "classical": {
+        "starting_pop": 157,
+        "final_pop": 0,
+        "peak_pop": 157,
+        "peak_gen": 0,
+        "min_pop": 0,
+        "min_gen": 3,
+        "avg_pop": 0.36127744510978044,
+        "extinct": true,
+        "extinction_gen": 3,
+        "survived_gens": 3,
+        "final_states": {
+          "CREATIVE": 0,
+          "ANALYTIC": 0,
+          "SUPERPOSITION": 0,
+          "LIFE_FORCE": 0,
+          "CANCER": 0,
+          "EMPTY": 600
+        },
+        "population_trajectory": [
+          157,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "quantum": {
+        "starting_pop": 157,
+        "final_pop": 23,
+        "peak_pop": 167,
+        "peak_gen": 2,
+        "min_pop": 16,
+        "min_gen": 236,
+        "avg_pop": 40.98403193612774,
+        "extinct": false,
+        "extinction_gen": null,
+        "survived_gens": 501,
+        "final_states": {
+          "CREATIVE": 4,
+          "ANALYTIC": 1,
+          "SUPERPOSITION": 10,
+          "LIFE_FORCE": 8,
+          "CANCER": 0,
+          "EMPTY": 577
+        },
+        "population_trajectory": [
+          157,
+          42,
+          46,
+          41,
+          69,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "classical_extinctions": 10,
+    "quantum_extinctions": 0,
+    "classical_survival_rate": 0.0,
+    "quantum_survival_rate": 1.0,
+    "avg_final_pop_classical": 0.0,
+    "avg_final_pop_quantum": 31.1,
+    "quantum_advantage": 311.0
+  }
+}
